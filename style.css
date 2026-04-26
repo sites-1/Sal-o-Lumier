@@ -1,0 +1,93 @@
+/* Definição de Variáveis para facilitar a elegância */
+:root {
+    --cor-fundo: #d88b8b;     /* Cinza Platina (Leve e sofisticado) */
+    --cor-texto: #2D2D2D;     /* Carvão (Leitura clara e séria) */
+    --cor-header: #1A1A1A;    /* Preto Profundo (Contraste luxuoso) */
+    --cor-ouro: #C5A059;      /* Dourado Champanhe (Toque de classe) */
+    --cor-card: #d88b8b;
+}
+
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    margin: 0; 
+    background-color: var(--cor-fundo); 
+    color: var(--cor-texto); 
+    text-align: center; 
+}
+
+header { 
+    padding: 40px; 
+    background: var(--cor-header); 
+    color: var(--cor-ouro); 
+}
+
+#status-atendimento { 
+    margin-top: 10px; 
+    font-weight: 600; 
+    letter-spacing: 1px; 
+}
+
+.carousel-container { 
+    overflow: hidden; 
+    padding: 50px 0; 
+    background: transparent; 
+}
+
+.carousel { 
+    display: flex; 
+    gap: 30px; /* Mais espaçamento traz elegância */
+    width: max-content; 
+    animation: scroll 30s linear infinite; 
+}
+
+.card { 
+    background: var(--cor-card); 
+    padding: 20px; 
+    border-radius: 2px; /* Bordas retas são mais modernas que arredondadas */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); /* Sombra suave */
+    width: 220px; 
+    flex-shrink: 0; 
+    border-bottom: 3px solid var(--cor-ouro); /* Detalhe premium */
+}
+
+.card img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+}
+
+#agendamento { 
+    padding: 60px 20px; 
+    background: #d88b8b; 
+}
+
+.btn-whatsapp { 
+    background-color: var(--cor-header); 
+    color: var(--cor-ouro); 
+    padding: 15px 30px; 
+    text-decoration: none; 
+    border: 1px solid var(--cor-ouro);
+    font-weight: bold; 
+    display: inline-block; 
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: var(--cor-ouro);
+    color: #d88b8b;
+}
+
+footer { 
+    background: var(--cor-header); 
+    color: #d88b8b; 
+    padding: 30px; 
+    margin-top: 20px; 
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+}
+
+@keyframes scroll { 
+    0% { transform: translateX(0); } 
+    100% { transform: translateX(-50%); } 
+}
